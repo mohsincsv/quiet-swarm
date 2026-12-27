@@ -1,0 +1,32 @@
+# Python & environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Local raw caches, large SQLite trace stores & adapter weights
+# (Curated summaries, plots, transcripts & training curves live under results/)
+data/raw_cache/
+artifacts/
+*.sqlite
+*.jsonl
+!results/training_curves/**/*.jsonl
+*.safetensors
+*.bin
+**/tokenizer.json
+**/vocab.json
+**/merges.txt
+*.parquet
+*.db-journal
+*.db-wal
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

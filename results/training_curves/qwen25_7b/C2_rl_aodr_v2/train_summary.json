@@ -1,0 +1,41 @@
+{
+  "method": "C2_rl_aodr_v2",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_slug": "qwen25_7b",
+  "steps_completed": 48,
+  "target_steps": 48,
+  "halted_by_watchdog": false,
+  "init_seconds": 145.19,
+  "wall_seconds": 780.91,
+  "approx_usd": 0.987,
+  "preflight_four_mask_linearity": {
+    "passed": true,
+    "math_additive_rel_error": 0.00853326259238352,
+    "math_weighted_rel_error": 0.012268320270653488,
+    "flash_4mask_additive_rel_error": 0.010419210840293744,
+    "math_threshold": 0.02,
+    "flash_threshold": 0.025,
+    "grad_norm_union": 140.15525817871094
+  },
+  "adapter_vol_dir": "/vol/stage2/adapters/qwen25_7b/C2_rl_aodr_v2",
+  "final_step_metrics": {
+    "step": 47,
+    "method": "C2_rl_aodr_v2",
+    "step_sec": 12.25,
+    "n_spans": 123,
+    "loss": 0.19551,
+    "kl_ref": 0.02086,
+    "engine_kl": 0.00027,
+    "clip_fraction": 0.002,
+    "grad_norm": 0.5607,
+    "mean_reward": 0.2473,
+    "format_pass_rate": 0.9844,
+    "solved_given_format": 0.2506,
+    "true_silence_rate": 0.7375,
+    "false_silence_rate": 0.4583,
+    "mean_board_tokens": 90.6,
+    "active_replay_fraction": 0.3672,
+    "resolved_active_fraction": 0.6809,
+    "pos_delta_active_fraction": 0.383
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "four_mask_gradient_linearity_bf16_fp32reduce": {
+    "passed": true,
+    "dtype_name": "torch.bfloat16",
+    "fp32_logprob_reduction": true,
+    "additive_rel_error": 0.0027997473294388868,
+    "weighted_rel_error": 0.0032074113616329582,
+    "threshold": 0.02,
+    "grad_norm_union": 49.59778594970703
+  },
+  "four_mask_gradient_linearity_fp32": {
+    "passed": true,
+    "dtype_name": "torch.float32",
+    "fp32_logprob_reduction": true,
+    "additive_rel_error": 1.2585992195942222e-07,
+    "weighted_rel_error": 1.5911777417947168e-07,
+    "threshold": 0.02,
+    "grad_norm_union": 49.611637115478516
+  },
+  "pristine_lora_sync_50_steps": {
+    "passed": true,
+    "num_steps": 50,
+    "pristine_max_abs_diff": 8.096685633063316e-08,
+    "pristine_rel_update_loss": 6.526884745285137e-05,
+    "incremental_max_abs_diff": 0.0011270424583926797,
+    "incremental_rel_update_loss": 0.9893826247042982,
+    "threshold": 0.0001
+  },
+  "engine_kl_drift_sanity": {
+    "passed": true,
+    "max_abs_logprob_diff": 0.005000114440917969,
+    "mean_forward_kl": 9.834766387939453e-06,
+    "ratio_clip_fraction": 0.0,
+    "max_kl_threshold": 0.05
+  },
+  "credit_variance_diagnostic_g16": {
+    "g_agents": 16,
+    "n_rollouts": 4,
+    "k_evidence": 2,
+    "chatter_prob": 0.35,
+    "como_loo_sign_accuracy_evidence": 0.9675716440422323,
+    "como_loo_sign_accuracy_chatter": 0.5322375127420998,
+    "flat_tax_evidence_suppression_rate": 0.03770739064856712,
+    "aep_sign_accuracy_chatter": 0.5387359836901121,
+    "aodr_static_sign_accuracy_evidence": 1.0,
+    "aodr_protected_sign_accuracy_evidence": 1.0,
+    "aodr_sign_accuracy_chatter": 1.0,
+    "como_loo_grad_snr_evidence": 1.6714112203892526,
+    "aodr_static_grad_snr_evidence": 4.830054643749179,
+    "aodr_protected_grad_snr_evidence": 4.829877491700215,
+    "aodr_replay_fraction": 0.3874609375
+  },
+  "credit_variance_diagnostic_g64": {
+    "g_agents": 64,
+    "n_rollouts": 4,
+    "k_evidence": 2,
+    "chatter_prob": 0.35,
+    "como_loo_sign_accuracy_evidence": 0.6804733727810651,
+    "como_loo_sign_accuracy_chatter": 0.6461406518010292,
+    "flat_tax_evidence_suppression_rate": 0.34023668639053256,
+    "aep_sign_accuracy_chatter": 0.6620926243567753,
+    "aodr_static_sign_accuracy_evidence": 0.5739644970414202,
+    "aodr_protected_sign_accuracy_evidence": 0.7292899408284024,
+    "aodr_sign_accuracy_chatter": 1.0,
+    "como_loo_grad_snr_evidence": 0.6805301351189436,
+    "aodr_static_grad_snr_evidence": 0.2679004484828839,
+    "aodr_protected_grad_snr_evidence": 0.46565318349994006,
+    "aodr_replay_fraction": 0.36181640625
+  },
+  "all_preflight_gates_passed": true
+}

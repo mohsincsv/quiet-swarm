@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quiet-swarm"
+version = "0.1.0"
+description = "Counterfactual silence-pricing RL, vLLM APC telemetry, and empirical failure diagnostics for shared-board multi-agent swarms."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Mohsin Iqbal"}]
+requires-python = ">=3.11"
+keywords = [
+    "multi-agent",
+    "reinforcement-learning",
+    "grpo",
+    "counterfactual-credit",
+    "vllm",
+    "llm-swarms",
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "pyarrow>=15.0",
+    "datasets>=2.19",
+    "huggingface_hub>=0.23",
+    "httpx>=0.27",
+    "pyyaml>=6.0",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+rl = ["torch>=2.4", "peft>=0.13", "transformers>=4.46"]
+cloud = ["modal>=0.64"]
+
+[project.scripts]
+qswarm = "quiet_swarm.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
